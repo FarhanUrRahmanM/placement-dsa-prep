@@ -608,6 +608,7 @@ Arrays , searching ,sorting
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0458-poor-pigs](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0458-poor-pigs) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0470-implement-rand10-using-rand7](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0470-implement-rand10-using-rand7) |
 | [0492-construct-the-rectangle](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0492-construct-the-rectangle) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0556-next-greater-element-iii](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0556-next-greater-element-iii) |
@@ -1010,6 +1011,7 @@ Arrays , searching ,sorting
 | [0382-linked-list-random-node](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0382-linked-list-random-node) |
 | [0384-shuffle-an-array](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0384-shuffle-an-array) |
 | [0398-random-pick-index](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0398-random-pick-index) |
+| [0470-implement-rand10-using-rand7](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0470-implement-rand10-using-rand7) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 ## Monotonic Stack
 |  |
@@ -1077,4 +1079,12 @@ Arrays , searching ,sorting
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0332-reconstruct-itinerary) |
+## Rejection Sampling
+|  |
+| ------- |
+| [0470-implement-rand10-using-rand7](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0470-implement-rand10-using-rand7) |
+## Probability and Statistics
+|  |
+| ------- |
+| [0470-implement-rand10-using-rand7](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0470-implement-rand10-using-rand7) |
 <!---LeetCode Topics End-->
