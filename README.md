@@ -68,6 +68,7 @@ Arrays , searching ,sorting
 | [0456-132-pattern](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0456-132-pattern) |
 | [0457-circular-array-loop](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0457-circular-array-loop) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0477-total-hamming-distance](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0477-total-hamming-distance) |
 | [0485-max-consecutive-ones](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0493-reverse-pairs) |
 | [0494-target-sum](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0494-target-sum) |
@@ -562,6 +563,7 @@ Arrays , searching ,sorting
 | [0397-integer-replacement](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0397-integer-replacement) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0461-hamming-distance](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0461-hamming-distance) |
+| [0477-total-hamming-distance](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0477-total-hamming-distance) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Database
@@ -611,6 +613,7 @@ Arrays , searching ,sorting
 | [0458-poor-pigs](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0458-poor-pigs) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0470-implement-rand10-using-rand7](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0470-implement-rand10-using-rand7) |
+| [0477-total-hamming-distance](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0477-total-hamming-distance) |
 | [0492-construct-the-rectangle](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0492-construct-the-rectangle) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0556-next-greater-element-iii](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0556-next-greater-element-iii) |
