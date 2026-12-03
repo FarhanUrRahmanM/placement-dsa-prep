@@ -49,6 +49,7 @@ Arrays , searching ,sorting
 | [0384-shuffle-an-array](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0384-shuffle-an-array) |
 | [0391-perfect-rectangle](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0391-perfect-rectangle) |
 | [0399-evaluate-division](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0399-evaluate-division) |
+| [0403-frog-jump](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0403-frog-jump) |
 | [0406-queue-reconstruction-by-height](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0406-queue-reconstruction-by-height) |
 | [0407-trapping-rain-water-ii](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0407-trapping-rain-water-ii) |
 | [0410-split-array-largest-sum](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0410-split-array-largest-sum) |
@@ -185,6 +186,7 @@ Arrays , searching ,sorting
 | [0376-wiggle-subsequence](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0376-wiggle-subsequence) |
 | [0377-combination-sum-iv](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0377-combination-sum-iv) |
 | [0397-integer-replacement](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0397-integer-replacement) |
+| [0403-frog-jump](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0403-frog-jump) |
 | [0410-split-array-largest-sum](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0410-split-array-largest-sum) |
 | [0413-arithmetic-slices](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0413-arithmetic-slices) |
 | [0416-partition-equal-subset-sum](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0416-partition-equal-subset-sum) |
