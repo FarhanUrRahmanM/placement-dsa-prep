@@ -1,33 +1,48 @@
 class Solution {
+    static int count = 0;
     public int totalNQueens(int n) {
-        boolean[] cols = new boolean[n];
-        boolean[] diag1 = new boolean[2 * n - 1];
-        boolean[] diag2 = new boolean[2 * n - 1];
-        return backtrack(0, n, cols, diag1, diag2);
-    }
-    private int backtrack(int row, int n,
-         boolean[] cols,
-           boolean[] diag1,
-      boolean[] diag2) {
-        if (row == n) {
-            return 1;
+        count = 0;
+        char[][] board = new char[n][n];
+        for (int i = 0; i < n; i++) {
+            Arrays.fill(board[i], '.');
         }
-        int count = 0;
-        for (int col = 0; col < n; col++) {
-            int d1 = row - col + n - 1;
-            int d2 = row + col;
-            if (cols[col] || diag1[d1] || diag2[d2]) {
-                continue;
-            }
-            cols[col] = true;
-            diag1[d1] = true;
-            diag2[d2] = true;
-
-            count += backtrack(row + 1, n, cols, diag1, diag2);
-            cols[col] = false;
-            diag1[d1] = false;
-            diag2[d2] = false;
-        }
+       helper(board, 0);
         return count;
+    }
+    public void helper(char[][] board, int row) {
+        if (row == board.length) {
+            count++;
+            return;
+        }
+        for (int j = 0; j < board.length; j++) {
+            if (isSafe(board, row, j)) {
+                board[row][j] = 'Q';
+
+                helper(board, row + 1);
+
+                board[row][j] = '.';
+            }
+        }
+    }
+    public static boolean isSafe(char[][] board, int row, int col) {
+        for (int i = row - 1; i >= 0; i--) {
+            if (board[i][col] == 'Q') {
+                return false;
+            }
+        }
+        for (int i = row - 1, j = col + 1;
+             i >= 0 && j < board.length; i--, j++) {
+            if (board[i][j] == 'Q') {
+                return false;
+            }
+        }
+        for (int i = row - 1, j = col - 1;
+             i >= 0 && j >= 0; i--, j--) {
+            if (board[i][j] == 'Q') {
+                return false;
+            }
+        }
+
+        return true;
     }
 }
