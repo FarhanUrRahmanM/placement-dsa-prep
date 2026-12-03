@@ -50,6 +50,7 @@ Arrays , searching ,sorting
 | [0391-perfect-rectangle](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0391-perfect-rectangle) |
 | [0399-evaluate-division](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0399-evaluate-division) |
 | [0406-queue-reconstruction-by-height](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0406-queue-reconstruction-by-height) |
+| [0407-trapping-rain-water-ii](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0407-trapping-rain-water-ii) |
 | [0410-split-array-largest-sum](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0410-split-array-largest-sum) |
 | [0413-arithmetic-slices](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0413-arithmetic-slices) |
 | [0414-third-maximum-number](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0414-third-maximum-number) |
@@ -369,6 +370,7 @@ Arrays , searching ,sorting
 | [0304-range-sum-query-2d-immutable](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0304-range-sum-query-2d-immutable) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0407-trapping-rain-water-ii](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0407-trapping-rain-water-ii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0417-pacific-atlantic-water-flow) |
 | [0419-battleships-in-a-board](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0419-battleships-in-a-board) |
 | [0498-diagonal-traverse](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0498-diagonal-traverse) |
@@ -439,6 +441,7 @@ Arrays , searching ,sorting
 | [0322-coin-change](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0322-coin-change) |
 | [0365-water-and-jug-problem](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0365-water-and-jug-problem) |
 | [0399-evaluate-division](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0399-evaluate-division) |
+| [0407-trapping-rain-water-ii](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0407-trapping-rain-water-ii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0417-pacific-atlantic-water-flow) |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0429-n-ary-tree-level-order-traversal) |
 | [0449-serialize-and-deserialize-bst](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0449-serialize-and-deserialize-bst) |
@@ -869,6 +872,7 @@ Arrays , searching ,sorting
 | [0332-reconstruct-itinerary](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0332-reconstruct-itinerary) |
 | [0347-top-k-frequent-elements](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0407-trapping-rain-water-ii](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0407-trapping-rain-water-ii) |
 | [0420-strong-password-checker](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0420-strong-password-checker) |
 | [0451-sort-characters-by-frequency](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0451-sort-characters-by-frequency) |
 | [0502-ipo](https://github.com/FarhanUrRahmanM/placement-dsa-prep/tree/master/0502-ipo) |
